@@ -1,0 +1,26 @@
+
+.tarjeta {
+    background-color: var(--beige-tarjeta);
+    border: 1px solid var(--cafe-medio);   /* Borde delgado color café */
+    border-radius: 10px;                   /* Esquinas redondeadas */
+    padding: 20px;                         /* Espacio interior entre el borde y el contenido */
+    margin-bottom: 15px;                   /* Separación exterior */
+    width: 280px;
+}
+
+.galeria-productos {
+    display: flex;              /* Activa el contenedor flexible */
+    flex-direction: row;        /* Organiza las tarjetas en fila horizontal */
+    justify-content: center;    /* Centra las tarjetas horizontalmente */
+    align-items: stretch;       /* Iguala la altura de todas las tarjetas de la fila */
+    flex-wrap: wrap;            /* Permite que las tarjetas bajen a otra fila si no caben */
+    gap: 30px;                  /* Espacio uniforme de 30px entre cada tarjeta */
+}
+.tarjeta {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.tarjeta:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(62, 39, 35, 0.2);
+}

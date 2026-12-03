@@ -1,0 +1,359 @@
+
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>"LA LUNA" | Snack's & Coffee</title>
+
+    <style>
+        :root {
+            --crema-fondo: #F5EFE6;
+            --beige-tarjeta: #E8DFCA;
+            --cafe-oscuro: #3E2723;
+            --cafe-medio: #6D4C41;
+            --naranja-quemado: #CC5500;
+            --naranja-hover: #A04000;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: var(--crema-fondo);
+            color: var(--cafe-oscuro);
+            line-height: 1.6;
+        }
+
+
+        header {
+            background-color: var(--cafe-oscuro);
+            color: var(--crema-fondo);
+            padding: 20px 10%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            border-bottom: 4px solid var(--naranja-quemado);
+        }
+
+        .logo h1 {
+            font-size: 2rem;
+            letter-spacing: 2px;
+            color: var(--crema-fondo);
+        }
+
+        .logo h2 {
+            font-size: 1rem;
+            font-weight: normal;
+            color: var(--naranja-quemado);
+            letter-spacing: 1px;
+        }
+
+        nav {
+            display: flex;
+            gap: 15px;
+            margin-top: 10px;
+        }
+
+        nav a {
+            color: var(--crema-fondo);
+            text-decoration: none;
+            font-weight: bold;
+            padding: 8px 15px;
+            border-radius: 5px;
+            transition: background-color 0.3s ease;
+        }
+
+        nav a:hover {
+            background-color: var(--naranja-quemado);
+        }
+
+
+        #inicio {
+            text-align: center;
+            padding: 60px 20px;
+            background-color: var(--beige-tarjeta);
+        }
+
+        .eslogan {
+            font-weight: italic;
+            font-size: 28px;
+            color: var(--cafe-oscuro);
+            margin-bottom: 25px;
+            font-weight: 500;
+        }
+
+        .hero-img {
+            width: 100%;
+            max-width: 300px;
+            height: auto;
+            border-radius: 12px;
+            box-shadow: 0 8px 16px rgba(62, 39, 35, 0.25);
+        }
+
+     
+        #productos {
+            padding: 60px 10%;
+            text-align: center;
+        }
+
+        .titulo-seccion {
+            font-size: 2rem;
+            display: inline-block;
+            padding-bottom: 8px;
+            margin-bottom: 35px;
+            border-bottom: 3px solid var(--naranja-quemado);
+        }
+
+        .galeria-productos {
+            display: flex;
+            justify-content: center;
+            gap: 30px;
+            flex-wrap: wrap;
+        }
+
+        .tarjeta {
+            background-color: var(--beige-tarjeta);
+            border: 1px solid var(--cafe-medio);
+            border-radius: 10px;
+            padding: 20px;
+            width: 280px;
+            box-shadow: 0 4px 10px rgba(62, 39, 35, 0.1);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            justify-content: center;
+        }
+
+        .tarjeta:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 20px rgba(62, 39, 35, 0.2);
+        }
+
+        .tarjeta img {
+            width: 100%;
+            height: 180px;
+            object-fit: cover;
+            border-radius: 8px;
+            margin-bottom: 15px;
+            justify-content: center;
+        }
+
+        .tarjeta h3 {
+            color: var(--naranja-quemado);
+            margin-bottom: 10px;
+            font-size: 1.3rem;
+             justify-content: center;
+        }
+
+   
+        footer {
+            background-color: var(--cafe-oscuro);
+            color: var(--crema-fondo);
+            padding: 50px 10%;
+            text-align: center;
+            border-top: 4px solid var(--naranja-quemado);
+        }
+
+        footer h3 {
+            font-size: 1.8rem;
+            color: var(--naranja-quemado);
+            margin-bottom: 15px;
+        }
+
+        footer p {
+            margin-bottom: 8px;
+            font-size: 1rem;
+        }
+
+        footer .titulo-seccion {
+            margin-top: 35px;
+            font-size: 1.6rem;
+            color: var(--crema-fondo);
+        }
+
+        .formulario-cafe {
+            max-width: 500px;
+            margin: 0 auto;
+            background-color: var(--beige-tarjeta);
+            color: var(--cafe-oscuro);
+            padding: 30px;
+            border-radius: 12px;
+            text-align: left;
+            box-shadow: 0 6px 15px rgba(0, 0, 0, 0.3);
+        }
+
+        .grupo-campo {
+            margin-bottom: 18px;
+        }
+
+        .grupo-campo label {
+            display: block;
+            font-weight: italic;
+            margin-bottom: 6px;
+        }
+
+        .grupo-campo input,
+        .grupo-campo textarea {
+            width: 100%;
+            padding: 10px 12px;
+            border: 1px solid var(--cafe-medio);
+            border-radius: 6px;
+            background-color: var(--crema-fondo);
+            color: var(--cafe-oscuro);
+            font-family: inherit;
+            font-size: 1rem;
+        }
+
+        .grupo-campo input:focus,
+        .grupo-campo textarea:focus {
+            outline: none;
+            border-color: var(--naranja-quemado);
+            box-shadow: 0 0 5px rgba(204, 85, 0, 0.4);
+        }
+
+        .btn-enviar {
+            width: 100%;
+            padding: 12px;
+            background-color: var(--naranja-quemado);
+            color: var(--crema-fondo);
+            border: none;
+            border-radius: 6px;
+            font-size: 1.1rem;
+            font-weight: italic;
+            cursor: pointer;
+            transition: background-color 0.3s ease;
+        }
+
+        .btn-enviar:hover {
+            background-color: var(--naranja-hover);
+        }
+        @media (max-width: 768px) {
+    header {
+        justify-content: center;
+        text-align: center;
+        padding: 20px 5%;
+    }
+
+    #productos, footer {
+        padding: 40px 5%;
+    }
+
+    .eslogan {
+        font-size: 22px;
+    }
+}
+    </style>
+</head>
+<body>
+    <header>
+        <div class="logo">
+            <h1>"LA LUNA"</h1>
+            <h2>Snack's & Coffee</h2>
+        </div>
+        <nav>
+            <a href="#inicio">Inicio</a>
+            <a href="#productos">Productos</a>
+            <a href="#contacto">Contacto</a>
+        </nav>
+    </header>
+
+    <main>
+        <section id="productos">
+    <h2 class="titulo-seccion">Nuestras Especialidades</h2>
+    <h3>BEBIDAS</h3>
+   
+    <div class="galeria-productos">
+        
+        <article class="tarjeta">
+            <img src="imagenes/late.jpg" alt="Taza de café latte">
+            <h3>Café Latte</h3>
+            <p>Espresso intenso combinado con leche vaporizada cremosa y arte latte.</p>
+        </article>
+
+        <article class="tarjeta">
+            <img src="imagenes/MATCHA.jpg" alt="Matcha Especial">
+            <h3>Matcha Especial</h3>
+            <p>Matcha especialidad de sabores al gusto.</p>
+        </article>
+
+        <article class="tarjeta">
+            <img src="imagenes/FRAPUCHINO.jpg" alt="Frapuchino escarchado">
+            <h3>Frapuchino</h3>
+            <p>Frapuchino preparado con la receta del local.</p>
+        </article>
+
+        <article class="tarjeta">
+            <img src="imagenes/FRAPE OREO.jpg" alt="frape de oreo">
+            <h3>Frapé Oreo</h3>
+            <p>Frapé original con extra oreo.</p>
+        </article>
+
+       
+    <h2 class="titulo-seccion">COMIDA RAPIDA</h2>
+      <article class="tarjeta">
+            <img src="imagenes/HAMB.jpg" alt="Enorme y deli">
+            <h3>HAMBURGUESA</h3>
+            <p> DELICIOSA COMBINACION DE INGREDIENTES FRESCOS.</p>
+        </article>
+
+     <article class="tarjeta">
+            <img src="imagenes/LEMON PEPPER.jpg" alt="Jugosas">
+            <h3>ALITAS LEMON PEPPER</h3>
+            <p>CEROPICANTES.</p>
+        </article>
+
+         <article class="tarjeta">
+            <img src="imagenes/ALITAS BBQ.jpg" alt="caramelo">
+            <h3>ALITAS BBQ</h3>
+            <p>JUGOSITAS.</p>
+        </article>
+
+         <article class="tarjeta">
+            <img src="imagenes/HOTDOG.jpg" alt="cebolla caramelizada">
+            <h3>HOTDOG</h3>
+            <p>CEBOLLA, TOCINO Y SALCHICHA.</p>
+        </article>
+
+         <article class="tarjeta">
+            <img src="imagenes/SALCHIPAPAS.jpg" alt="crujientes">
+            <h3>SALCHIPAPAS</h3>
+            <p>EN GAJOS O A LA FRANCESA.</p>
+        </article>
+    </div> 
+</section>
+
+    </main>
+
+    <footer id="contacto">
+        <h3>Contacto</h3>
+        <p>Visítanos y disfruta de una experiencia única.</p>
+        <p><strong>Horario:</strong> Lunes a Domingo de 5:00 pm a 10:00 PM</p>
+        <p><strong>Ubicación:</strong> José Robledo Landeros #19, Col. Palmar de los Sacerdotes</p>
+
+        <h2 class="titulo-seccion">Suscríbete, nos interesa tu opinión</h2>
+        <form action="#" method="POST" class="formulario-cafe">
+            <div class="grupo-campo">
+                <label for="nombre">Nombre completo:</label>
+                <input type="text" id="nombre" name="nombre" placeholder="Ej. Celia Sustaita" required>
+            </div>
+            <div class="grupo-campo">
+                <label for="correo">Correo electrónico:</label>
+                <input type="email" id="correo" name="correo" placeholder="correo@ejemplo.com" required>
+            </div>
+            <div class="grupo-campo">
+                <label for="mensaje">Mensaje o pedido:</label>
+                <textarea id="mensaje" name="mensaje" rows="4" placeholder="Escribe aquí tu comentario o pedido..." required></textarea>
+            </div>
+            <button type="submit" class="btn-enviar">Enviar Mensaje</button>
+        </form>
+    </footer>
+</body>
+</html>
